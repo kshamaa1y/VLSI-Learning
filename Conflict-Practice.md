@@ -2,7 +2,7 @@ VLSI Learning Project
 
 
 
-This is the main branch version.
+This is the updated  main branch version.
 
 
 
